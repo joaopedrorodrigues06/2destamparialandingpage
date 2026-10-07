@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2D Estamparia | Camisas Personalizadas em Vila Velha - ES</title>
+<meta name="description" content="2D Estamparia: camisas e uniformes personalizados em Vila Velha - ES para empresas, escolas, eventos, igrejas, equipes e projetos especiais. Peça seu orçamento.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2D Estamparia | Camisas Personalizadas em Vila Velha - ES">
+<meta property="og:description" content="Camisas e uniformes que carregam a sua marca. Arte, amostra e produção com qualidade.">
+<meta property="og:image" content="assets/images/hero.jpg">
+<link rel="icon" href="assets/images/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#inicio" class="nav__logo" aria-label="2D Estamparia – voltar ao início"><img src="assets/images/logo-white.png" alt="2D Estamparia" width="700" height="382"></a>
+  <nav class="nav__links" id="menu" aria-label="Principal">
+    <a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a>
+    <a href="#orcamento">Orçamento</a><a href="#instagram">Instagram</a><a href="#localizacao">Localização</a>
+    <a href="#orcamento" class="btn btn--red nav__cta" data-whatsapp>Solicitar orçamento</a>
+  </nav>
+  <button class="nav__toggle" id="toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero__bg" aria-hidden="true"><i></i><i></i></div>
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <h1>Camisas e uniformes que carregam a <span class="u">sua marca</span>.</h1>
+      <p>Na 2D Estamparia você cria camisas personalizadas, uniformes e estampas sob medida para empresas, escolas, eventos, igrejas e equipes, com a experiência de quem vive de estamparia.</p>
+      <div class="hero__cta">
+        <a href="#orcamento" class="btn btn--red btn--lg" data-whatsapp><svg><use href="#i-chat"/></svg>Solicitar orçamento<svg class="arr"><use href="#i-arrow"/></svg></a>
+        <a href="#projetos" class="btn btn--ghost btn--lg">Conheça nossos projetos</a>
+      </div>
+      <ul class="checks">
+        <li><svg><use href="#i-check"/></svg>Personalização completa</li>
+        <li><svg><use href="#i-check"/></svg>Acabamento de qualidade</li>
+        <li><svg><use href="#i-check"/></svg>Amostra antes de produzir</li>
+      </ul>
+    </div>
+    <figure class="hero__visual">
+      <div class="hero__slides" id="heroSlides" role="button" tabindex="0" aria-label="Ver o próximo projeto">
+        <img class="on" src="assets/images/hero.jpg" alt="Camisa off-white com a estampa JESUS IS ENOUGH, frente e costas, produzida pela 2D Estamparia" width="1100" height="825">
+        <img src="assets/images/hero-2.jpg" alt="Camisa off-white com a estampa JESUS IS KING, frente e costas, produzida pela 2D Estamparia" width="1100" height="825" loading="lazy">
+      </div>
+      <figcaption class="chip chip--b">Estamparia sob medida</figcaption>
+      <div class="dots" id="heroDots"><button aria-label="Projeto 1" class="on"></button><button aria-label="Projeto 2"></button></div>
+    </figure>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="section section--light" id="sobre">
+  <div class="wrap about">
+    <div class="about__img reveal">
+      <img src="assets/images/logo.png" alt="Logo da 2D Estamparia – Pintando sua marca" loading="lazy" width="900" height="536">
+    </div>
+    <div class="reveal" style="--d:.1s">
+      <h2>Sobre a empresa</h2>
+      <p class="lead">A 2D Estamparia nasceu da vontade de transformar ideias e marcas em produtos que as pessoas gostam de vestir. Há <strong class="red">17 anos</strong> trabalhamos com estamparia e com a produção de camisas e uniformes personalizados.</p>
+      <p>Atendemos empresas, escolas, eventos, igrejas, equipes e projetos especiais. Cada pedido recebe atenção do começo ao fim: conversamos para entender o que você precisa, desenvolvemos a arte, apresentamos uma amostra para aprovação e só então iniciamos a produção, com cuidado no acabamento e na qualidade de cada peça.</p>
+      <p>Contamos com fornecedores e parceiros dentro do Espírito Santo e já produzimos camisas para grandes unidades escolares e diferentes projetos. Seja um uniforme para toda a equipe ou uma camisa para um evento marcante, nosso compromisso é entregar um resultado que represente bem a sua marca.</p>
+      <ul class="tags"><li>Empresas</li><li>Escolas</li><li>Eventos</li><li>Igrejas</li><li>Equipes</li><li>Projetos especiais</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- PROJETOS -->
+<section class="section section--dark" id="projetos">
+  <div class="wrap reveal">
+    <h2>Nossos projetos</h2>
+    <p class="sub">Confira alguns dos trabalhos desenvolvidos pela 2D Estamparia.</p>
+  </div>
+  <div class="carousel reveal">
+    <button class="car-btn car-btn--prev" aria-label="Projeto anterior"><svg><use href="#i-arrow"/></svg></button>
+    <div class="track" id="track" tabindex="0" aria-label="Portfólio de camisas"></div>
+    <button class="car-btn car-btn--next" aria-label="Próximo projeto"><svg><use href="#i-arrow"/></svg></button>
+  </div>
+</section>
+
+<!-- O QUE PRODUZIMOS -->
+<section class="section section--light" id="producao">
+  <div class="wrap">
+    <h2 class="reveal">O que produzimos</h2>
+    <div class="cards">
+      <article class="card reveal"><span class="ico">👕</span><h3>Camisas personalizadas</h3></article>
+      <article class="card reveal" style="--d:.05s"><span class="ico">🦺</span><h3>Uniformes</h3></article>
+      <article class="card reveal" style="--d:.1s"><span class="ico">🏢</span><h3>Camisas para empresas</h3></article>
+      <article class="card reveal" style="--d:.15s"><span class="ico">🎒</span><h3>Camisas escolares</h3></article>
+      <article class="card reveal"><span class="ico">🎓</span><h3>Camisas para formandos</h3></article>
+      <article class="card reveal" style="--d:.05s"><span class="ico">🎉</span><h3>Camisas para eventos</h3></article>
+      <article class="card reveal" style="--d:.1s"><span class="ico">🏆</span><h3>Camisas para equipes</h3></article>
+      <article class="card reveal" style="--d:.15s"><span class="ico">✏️</span><h3>Projetos personalizados</h3></article>
+    </div>
+  </div>
+</section>
+
+<!-- AMOSTRA -->
+<section class="section section--grey">
+  <div class="wrap reveal">
+    <h2>Veja antes de produzir</h2>
+    <p class="sub">Antes de iniciar a produção, desenvolvemos a arte da sua camisa e apresentamos uma amostra para aprovação. Assim, você consegue visualizar como ficará o projeto antes de produzir.</p>
+    <ol class="steps">
+      <li><b>Arte</b>Desenvolvemos a arte da sua camisa.</li>
+      <li><b>Amostra</b>Você visualiza como o projeto vai ficar.</li>
+      <li><b>Aprovação</b>Você aprova antes de produzir.</li>
+      <li><b>Produção</b>Só então iniciamos a produção.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- EVENTOS -->
+<section class="events reveal">
+  <div class="wrap">
+    <h2>Vai fazer um evento? A 2D pode fazer parte dele.</h2>
+    <p>Está organizando um evento, formatura, campeonato, confraternização ou projeto especial? Desenvolvemos camisas personalizadas para deixar seu evento ainda mais marcante.</p>
+    <a href="#orcamento" class="btn btn--white btn--lg" data-whatsapp>Quero fazer meu orçamento<svg class="arr"><use href="#i-arrow"/></svg></a>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS (DEMONSTRATIVOS: substitua por depoimentos reais) -->
+<section class="section section--light">
+  <div class="wrap">
+    <h2 class="reveal">Quem já pediu, recomenda.</h2>
+    <div class="cards cards--3">
+      <blockquote class="card quote reveal"><span class="stars" aria-label="5 estrelas">★★★★★</span><p>“Ficou exatamente como imaginávamos. A qualidade das camisas e da estampa ficou excelente.”</p><cite>Cliente 2D</cite></blockquote>
+      <blockquote class="card quote reveal" style="--d:.1s"><span class="stars" aria-label="5 estrelas">★★★★★</span><p>“Desde a criação da arte até a entrega, tivemos um ótimo atendimento. O resultado ficou muito bom.”</p><cite>Cliente 2D</cite></blockquote>
+      <blockquote class="card quote reveal" style="--d:.2s"><span class="stars" aria-label="5 estrelas">★★★★★</span><p>“Fizemos as camisas para nosso evento e todos adoraram o resultado.”</p><cite>Cliente 2D</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ORÇAMENTO -->
+<section class="band band--dark" id="orcamento">
+  <div class="band__deco" aria-hidden="true"></div>
+  <div class="wrap band__in reveal">
+    <svg class="bulb" viewBox="0 0 64 64" fill="none" stroke="#ff2a3c" stroke-width="3.5" stroke-linecap="round" aria-hidden="true"><path d="M24 44c0-6-8-9-8-18a16 16 0 0 1 32 0c0 9-8 12-8 18z"/><path d="M25 52h14M28 58h8M32 4V0M10 10l-3-3M54 10l3-3M4 28H0M60 28h4"/></svg>
+    <div>
+      <h2>Vamos tirar sua <span class="u">ideia</span> do papel?</h2>
+      <p>Conte para a gente o que você precisa. Nossa equipe pode ajudar desde a ideia da arte até a produção das suas camisas.</p>
+      <a href="#" class="btn btn--red btn--lg" data-whatsapp><svg><use href="#i-chat"/></svg>Solicitar orçamento<svg class="arr"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="band band--light" id="instagram">
+  <div class="wrap band__in reveal">
+    <svg class="ig" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#fdc830"/><stop offset=".5" stop-color="#f3194a"/><stop offset="1" stop-color="#7b3fe4"/></linearGradient></defs><rect x="4" y="4" width="56" height="56" rx="16" fill="url(#g)"/><rect x="16" y="16" width="32" height="32" rx="10" fill="none" stroke="#fff" stroke-width="5"/><circle cx="32" cy="32" r="8" fill="none" stroke="#fff" stroke-width="5"/><circle cx="43" cy="21" r="2.5" fill="#fff"/></svg>
+    <div>
+      <h2>Veja mais trabalhos no Instagram</h2>
+      <p>Acompanhe nossos projetos, novidades e trabalhos recentes.</p>
+      <a href="https://www.instagram.com/2d_estamparia/" class="btn btn--dark btn--lg" target="_blank" rel="noopener">Seguir no Instagram<svg class="arr"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+<section class="section section--grey" id="localizacao">
+  <div class="wrap reveal">
+    <h2>Onde estamos</h2>
+    <p class="sub"><strong>Avenida Ministro Salgado e Filho, Vila Velha - ES</strong></p>
+    <!-- Para um pino exato, troque o src pelo link "Incorporar mapa" do Google Maps -->
+    <iframe class="map" title="Mapa da 2D Estamparia" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Avenida+Ministro+Salgado+e+Filho,+Vila+Velha+-+ES&output=embed"></iframe>
+    <a class="btn btn--red btn--lg" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Avenida+Ministro+Salgado+e+Filho,+Vila+Velha+-+ES"><svg><use href="#i-pin"/></svg>Como chegar</a>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer__deco" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="footer__top">
+      <div>
+        <img src="assets/images/logo-white.png" alt="2D Estamparia" width="700" height="382" loading="lazy">
+        <p>Pintando sua marca.</p>
+        <a class="soc" href="#" data-whatsapp aria-label="Falar pelo WhatsApp"><svg><use href="#i-chat"/></svg></a>
+      </div>
+      <nav aria-label="Rodapé">
+        <a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a>
+        <a href="#orcamento">Orçamento</a><a href="#instagram">Instagram</a><a href="#localizacao">Localização</a>
+      </nav>
+    </div>
+    <div class="footer__bot">
+      <span><svg><use href="#i-pin"/></svg>Avenida Ministro Salgado e Filho, Vila Velha - ES</span>
+      <span>© 2026 2D Estamparia. Todos os direitos reservados.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden><button aria-label="Fechar">×</button><img alt=""></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.3 1.2 4.3 3.1 5.8L4 21l4.4-2.1c1.1.3 2.4.5 3.6.5 5.5 0 10-3.6 10-8S17.500 3 12 3z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.500A2.500 2.500 0 1 1 12 6.500a2.500 2.500 0 0 1 0 5z"/></symbol>
+</svg>
+<script src="js/main.js"></script>
+</body>
+</html>

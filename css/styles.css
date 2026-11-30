@@ -180,3 +180,15 @@ cite{font-style:normal;font-weight:700;font-size:.9rem}
 .lightbox button{position:absolute;top:1rem;right:1rem;width:48px;height:48px;font-size:2rem;line-height:1;background:#fff;border:0;border-radius:50%;cursor:pointer}
 @keyframes fade{from{opacity:0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Perguntas frequentes */
+.card h3 + p{margin:.5rem 0 0;font-size:.92rem;color:#555}
+.faq{display:grid;gap:.8rem;margin-top:2rem;max-width:860px}
+.faq details{background:#fff;border:1px solid #ececec;border-radius:16px;padding:1.1rem 1.4rem;box-shadow:0 4px 16px rgba(0,0,0,.05);transition:border-color .3s}
+.faq details[open]{border-color:rgba(228,9,26,.35)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;font-size:1.5rem;font-weight:700;color:var(--red);transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq summary h3{margin:0;font-size:1rem}
+.faq details p{margin:.8rem 0 0;color:#444}

@@ -1,0 +1,9 @@
+{
+  "name": "2d-estamparia-landing-page",
+  "private": true,
+  "description": "Landing page da 2D Estamparia",
+  "scripts": {
+    "dev": "node dev/server.js",
+    "start": "node dev/server.js"
+  }
+}

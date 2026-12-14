@@ -6,3 +6,8 @@ desktop.ini
 # Editor files
 .vscode/
 .idea/
+
+# Servidor local
+dev/.server.pid
+dev/.server.url
+

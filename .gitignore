@@ -11,3 +11,6 @@ desktop.ini
 dev/.server.pid
 dev/.server.url
 
+# Segredos e arquivos locais
+.env
+.env.*

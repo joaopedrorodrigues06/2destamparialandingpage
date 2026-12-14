@@ -1,6 +1,6 @@
 /* ========= CONFIGURAÇÃO ========= */
 // WhatsApp em formato internacional, só dígitos. Se ficar vazio, os botões levam à seção de orçamento.
-const WHATSAPP_NUMBER = "5527996505118";
+const WHATSAPP_NUMBER = "5527981558853";
 const WHATSAPP_MESSAGE = "Olá! Vim pelo site e gostaria de solicitar um orçamento de camisas.";
 
 // Fotos do portfólio (arquivos em assets/images/portfolio/). Adicione novos nomes aqui.
@@ -9,6 +9,8 @@ const PORTFOLIO = [
   { file: "camisa-01-costas.jpg", alt: "Costas da camisa com a estampa JESUS IS ENOUGH, produzida pela 2D Estamparia" },
   { file: "camisa-02-frente.jpg", alt: "Camisa off-white com a estampa JESUS com coroa na frente, produzida pela 2D Estamparia" },
   { file: "camisa-02-costas.jpg", alt: "Costas da camisa com a estampa JESUS IS KING, produzida pela 2D Estamparia" },
+  { file: "abada-01-frente.jpg", alt: "Frente do abadá colorido do Bloco do Resenha para o Carnaval, produzido pela 2D Estamparia" },
+  { file: "abada-01-costas.jpg", alt: "Costas do abadá do Bloco do Resenha com a estampa Bora Curtir!, produzido pela 2D Estamparia" },
 ];
 
 /* WhatsApp */

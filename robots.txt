@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://2destamparialandingpage.vercel.app/sitemap.xml
+Sitemap: https://www.2destamparia.com.br/sitemap.xml

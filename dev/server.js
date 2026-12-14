@@ -17,6 +17,8 @@ const URL_FILE = path.join(DEV_DIR, '.server.url');
 const FIRST_PORT = Number(process.env.PORT) || 3000;
 const LAST_PORT = FIRST_PORT + 10;
 const OPEN_BROWSER = !process.argv.includes('--no-open');
+// --rede: aceita acesso de outros computadores da mesma rede (ex.: http://192.168.x.x:3000)
+const LAN = process.argv.includes('--rede');
 
 const MIME = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8',
@@ -151,7 +153,7 @@ function bind(host, port) {
 async function listen(port) {
   let v4;
   try {
-    v4 = await bind('127.0.0.1', port);
+    v4 = await bind(LAN ? '0.0.0.0' : '127.0.0.1', port);
   } catch (err) {
     if (err.code === 'EADDRINUSE' && port < LAST_PORT) {
       log(`Porta ${port} ocupada por outro programa. Tentando ${port + 1}...`);
@@ -179,6 +181,11 @@ async function listen(port) {
     console.log('  ==============================================');
     console.log('   2D Estamparia - servidor local FUNCIONANDO');
     console.log(`   Endereço: ${url}`);
+    if (LAN) {
+      const ips = Object.values(require('os').networkInterfaces()).flat()
+        .filter((i) => i && i.family === 'IPv4' && !i.internal).map((i) => i.address);
+      for (const ip of ips) console.log(`   Na rede:  http://${ip}:${port}`);
+    }
     console.log('   Salve qualquer arquivo e o navegador recarrega.');
     console.log('   Para parar: feche esta janela ou use parar.bat');
     console.log('  ==============================================');

@@ -1,5 +1,5 @@
 @echo off
 cd /d "%~dp0"
-call parar.bat --quiet
+call "%~dp0parar.bat" --quiet
 timeout /t 1 >nul
-call iniciar.bat
+call "%~dp0iniciar.bat"

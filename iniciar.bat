@@ -21,7 +21,7 @@ del /q "dev\.server.pid" "dev\.server.url" 2>nul
 
 :iniciar
 echo Iniciando o servidor local...
-start "2D Estamparia - servidor (feche esta janela para parar)" cmd /k node dev\server.js
+start "2D Estamparia - servidor (feche esta janela para parar)" cmd /k node dev\server.js %*
 exit /b 0
 
 :sem_node

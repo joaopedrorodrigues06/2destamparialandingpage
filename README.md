@@ -22,12 +22,12 @@ Landing page institucional da **2D Estamparia** (Camisas e uniformes personaliza
 ## 💻 Visualização local (com recarga automática)
 Precisa apenas do [Node.js](https://nodejs.org) instalado. Nada é baixado.
 
-- **iniciar.bat**: dê dois cliques. Abre o servidor e o navegador em http://localhost:5500. Se já estiver rodando, só abre o navegador.
+- **iniciar.bat**: dê dois cliques. Abre o servidor e o navegador em http://localhost:3000. Se já estiver rodando, só abre o navegador.
 - **parar.bat**: encerra o servidor (ou feche a janela preta "2D Estamparia - servidor").
 - **reiniciar.bat**: para e inicia de novo.
 
 Ao salvar qualquer arquivo do site (HTML, CSS, JS, imagens), o navegador recarrega sozinho.
-Se a porta 5500 estiver ocupada, o servidor usa a próxima livre (5501, 5502...) e mostra o endereço na janela.
+Se a porta 3000 estiver ocupada, o servidor usa a próxima livre (3001, 3002...) e mostra o endereço na janela.
 Pelo terminal: `npm run dev`.
 
 O servidor fica em `dev/server.js`, não usa dependências e nunca serve `.env`, `.git` ou a pasta `dev`.

@@ -2,7 +2,7 @@
 // Sem dependências externas: usa apenas o Node.js instalado.
 // - Serve os arquivos do site (pasta acima de /dev)
 // - Recarrega o navegador sozinho quando um arquivo do site é salvo
-// - Se a porta 5500 estiver ocupada, tenta a próxima (até 5510)
+// - Se a porta 3000 estiver ocupada, tenta a próxima (até 3010)
 // - Nunca serve .env, .git ou a pasta /dev
 
 const http = require('http');
@@ -14,7 +14,7 @@ const ROOT = path.resolve(__dirname, '..');
 const DEV_DIR = __dirname;
 const PID_FILE = path.join(DEV_DIR, '.server.pid');
 const URL_FILE = path.join(DEV_DIR, '.server.url');
-const FIRST_PORT = Number(process.env.PORT) || 5500;
+const FIRST_PORT = Number(process.env.PORT) || 3000;
 const LAST_PORT = FIRST_PORT + 10;
 const OPEN_BROWSER = !process.argv.includes('--no-open');
 
@@ -138,9 +138,21 @@ process.on('SIGINT', () => process.exit(0));
 process.on('SIGTERM', () => process.exit(0));
 process.on('SIGBREAK', () => process.exit(0));
 
-function listen(port) {
-  const server = http.createServer(handler);
-  server.once('error', (err) => {
+// Escuta em 127.0.0.1 (IPv4) e ::1 (IPv6): alguns navegadores resolvem
+// "localhost" para ::1 e não tentam o IPv4, o que deixava a página sem abrir.
+function bind(host, port) {
+  return new Promise((resolve, reject) => {
+    const s = http.createServer(handler);
+    s.once('error', reject);
+    s.listen(port, host, () => resolve(s));
+  });
+}
+
+async function listen(port) {
+  let v4;
+  try {
+    v4 = await bind('127.0.0.1', port);
+  } catch (err) {
     if (err.code === 'EADDRINUSE' && port < LAST_PORT) {
       log(`Porta ${port} ocupada por outro programa. Tentando ${port + 1}...`);
       return listen(port + 1);
@@ -148,8 +160,18 @@ function listen(port) {
     console.error(`\nERRO: não foi possível iniciar o servidor (${err.code || err.message}).`);
     console.error(`Portas ${FIRST_PORT}-${LAST_PORT} ocupadas ou bloqueadas.\n`);
     process.exit(1);
-  });
-  server.listen(port, '127.0.0.1', () => {
+  }
+  try {
+    await bind('::1', port);
+  } catch (err) {
+    if (err.code === 'EADDRINUSE') {
+      v4.close();
+      log(`Porta ${port} ocupada (IPv6) por outro programa. Tentando ${port + 1}...`);
+      return listen(port + 1);
+    }
+    log(`Aviso: IPv6 indisponível (${err.code}); usando só 127.0.0.1.`);
+  }
+  {
     const url = `http://localhost:${port}`;
     fs.writeFileSync(PID_FILE, String(process.pid));
     fs.writeFileSync(URL_FILE, url);
@@ -162,7 +184,7 @@ function listen(port) {
     console.log('  ==============================================');
     console.log('');
     if (OPEN_BROWSER) exec(`start "" "${url}"`);
-  });
+  }
 }
 
 listen(FIRST_PORT);
